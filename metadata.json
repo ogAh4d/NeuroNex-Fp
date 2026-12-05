@@ -1,0 +1,7 @@
+{
+  "name": "Sewa StrayCare Odisha — Rescue & Veterinary Dispatch",
+  "description": "Twin-city Bhubaneswar and Cuttack stray animal rescue reporting, volunteer and veterinarian verification, community sponsors, and administrative dispatch platform.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
